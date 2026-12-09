@@ -8,7 +8,7 @@ require (
 	k8s.io/apimachinery v0.36.6
 	k8s.io/client-go v0.36.6
 	sigs.k8s.io/cluster-api v1.14.4
-	sigs.k8s.io/cluster-api/api v1.14.4
+	sigs.k8s.io/cluster-api/api v1.14.5
 	sigs.k8s.io/controller-runtime v0.24.1
 )
 
