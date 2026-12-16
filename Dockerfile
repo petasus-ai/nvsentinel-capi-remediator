@@ -30,7 +30,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH} \
 # already runs as its nonroot user; the USER line keeps that true should
 # the base change. The source label lets a registry link the image to the
 # repository.
-FROM gcr.io/distroless/static:nonroot@sha256:aafe993665bf6200db38a02c11a9351e782a84b6a45e7f33b6695638c88e3931
+FROM gcr.io/distroless/static:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 LABEL org.opencontainers.image.source="https://github.com/petasus-ai/nvsentinel-capi-remediator" \
       org.opencontainers.image.licenses="Apache-2.0"
 WORKDIR /
