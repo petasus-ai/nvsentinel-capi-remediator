@@ -1,7 +1,7 @@
 # The build stage runs on the build host's platform and cross-compiles for
 # the target platform, so a multi-platform build needs no emulation. Both
 # base images are pinned by digest; Dependabot keeps the pins current.
-FROM --platform=$BUILDPLATFORM docker.io/library/golang:1.26@sha256:670bb5aa5349ae03b8516764718486f4f16399134bdc9acd0c46a23f043ab05c AS builder
+FROM --platform=$BUILDPLATFORM docker.io/library/golang:1.26@sha256:5f240956f965ebed294243ca174e775f8357e25d3a7bce8923d69c0909b08f7f AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
